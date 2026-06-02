@@ -211,3 +211,4 @@ Tests are tagged for filtering:
 5. **"How do you verify pricing?"** — `calculateExpectedTotal()` utility computes expected tax (8%) and total, then `toBeCloseTo()` handles floating point comparison.
 
 6. **"What's the difference between your test suites?"** — Unit-style tests (login.spec) test single features. E2E tests (e2e.spec) test complete user journeys across all layers.
+
